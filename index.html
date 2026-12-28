@@ -774,6 +774,217 @@ body[data-mode=home]:has(.arrive) .shore:after{background:linear-gradient(#00193
 .pgTicket h3{margin:4px 0;color:#803815}.pgTicket span{font-size:14px}
 @media(prefers-reduced-motion:no-preference){.pgTicket{animation:flipStub .32s ease-out both}@keyframes flipStub{from{transform:rotateX(78deg);opacity:.3}}}
 @media(max-width:420px){.pgBook{gap:11px}.pgBook p{font-size:15px}.pgRow{padding:4px 7px}.pgRow img{width:48px}}
+.arrLevel{min-height:44px;padding:3px 6px;color:#176c61}
+.pgPrimer{min-height:44px;background:#e5f3ed;border:1px solid #bbdecf;color:#176052;font-size:15px;border-radius:13px}
+#box:has(.pgBook) .close{height:44px;width:44px}
+#box:has(.pgBook){max-height:94dvh;gap:10px}
+#box:has(.pgBook) .pgBook{gap:12px}
+[data-mode=guide] #scene .left .map{width:100%;min-width:0;max-width:none}
+/* The corner book and first station use the same warm brass edge. */
+#tools .topGuide,#exit .glass[onclick="pocket()"]{
+ color:#ffedbd;background:linear-gradient(155deg,#18536a,#122f4a);
+ border:1px solid #ecc988;box-shadow:inset 0 1px #fcf4c930,0 3px #02172f92;
+ font-size:15px;min-height:44px;border-radius:15px;padding:7px 14px;text-decoration:none;white-space:nowrap
+}
+#exit .glass[onclick="pocket()"]{order:3;min-height:39px;font-size:14px;padding:6px 12px}
+#exit>span{order:2;text-align:center}
+#exit{background:linear-gradient(#03192f99,transparent)}
+#exit>button:first-child{min-height:39px}
+.homeFirst{
+ min-height:44px;border:1px solid #ffd679;background:linear-gradient(#fff0b9,#ffce71);
+ border-radius:16px;color:#713717;text-shadow:0 1px #ffffff8a;padding:6px 18px;
+ box-shadow:inset 0 1px #fffdf2,0 3px #aa5822,0 5px 12px #08132e66;font-size:16px
+}
+[data-mode=home] .welcome h2{margin:4px 0 12px}
+.pgStart,.routeChoice{
+ width:100%;min-width:0;display:grid;grid-template-columns:68px minmax(0,1fr) auto;
+ gap:12px;text-align:left;align-items:center;justify-items:start;
+ padding:5px 14px 5px 7px;background:#fffdf7;color:#164b48;
+ border-radius:17px;border:1px solid #a1c5b9;box-shadow:0 3px #8fb9ad;font-size:22px
+}
+.pgStart img,.routeChoice img{height:auto;width:100%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 3px 3px #925b2736)}
+.pgStart b,.routeChoice b{display:block;font:900 21px/1.26 var(--serif)}
+.pgStart small,.routeChoice small{display:block;line-height:1.45;font-size:14px;color:#47675e;margin-top:3px;font-weight:600}
+.routeChoice{grid-template-columns:clamp(58px,6vw,75px) minmax(0,1fr) auto 11px;gap:9px}
+.routeChoice em{
+ font:800 14px/1.3 "PingFang SC",sans-serif;letter-spacing:.06em;
+ border-radius:9px;background:#dff1e7;color:#14604c;
+ padding:5px 8px;white-space:nowrap
+}
+.routeChoice:nth-child(2) em{background:#ddecfa;color:#265781}
+.routeChoice:nth-child(3) em{background:#f2e7fc;color:#753a83}
+.routeChoice i{font:500 28px/1 system-ui;color:#628579;align-self:center}
+.pgStart,.routeChoice.nextRoute{
+ color:#653013;border-color:#e9ac46;background:linear-gradient(110deg,#ffe199 1%,#fff4cf 61%,#ffe5a6);
+ box-shadow:0 3px #c78135,inset 0 1px 0 1px #fff6ce
+}
+.pgStart small,.routeChoice.nextRoute small{color:#77481d}
+.routeChoice.nextRoute em{background:#aa481c;color:#fffeed}
+.routeChoice.nextRoute i{color:#a34f22}
+.routeLevels{display:grid;gap:13px}
+.routeFoot{display:flex;justify-content:space-between;gap:6px}
+.routeFoot button{min-height:44px;border:none;background:transparent;box-shadow:none;padding:4px;font-size:15px}
+.routeFoot button:only-child{margin:auto}
+.postLead button.arrGuide{font-size:15px;min-height:44px;padding:3px;color:#115946}
+.postGames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.postGames .option small{font-size:13px}
+[data-mode=guide] #scene .panel{gap:12px;padding:17px 22px 10px}
+[data-mode=guide] .postLead{margin-top:-6px}
+[data-mode=guide] .challengeShelf{padding-top:0;border-block:1px dashed #d2b888;margin-top:3px}
+[data-mode=guide] .challengeShelf summary{min-height:44px;line-height:26px;text-align:center}
+[data-mode=guide] .routeFoot{margin-top:-8px}
+@media(max-width:800px){
+ .shell header{padding:7px 0 10px;gap:4px}
+ #tools{gap:5px}
+ #tools .glass{min-height:42px;min-width:40px;padding:4px 7px;gap:3px;white-space:nowrap}
+ #tools .topGuide{font-size:14px;padding-inline:9px;border-radius:13px}
+ #tools #lanternShare,#tools #sound{padding:4px}
+ .shell .brand{min-width:0}
+ .brand h1{font-size:clamp(16px,4.6vw,22px);overflow-wrap:anywhere;line-height:1.15}
+ .brand small{letter-spacing:1px;line-height:1.3}
+ [data-mode=home] .welcome{gap:14px;margin:3px 0 17px}
+ [data-mode=home] .welcome .mascot{width:clamp(90px,29vw,142px)}
+ [data-mode=home] .welcome h2{font-size:clamp(20px,5.8vw,27px);margin:0 0 8px}
+ [data-mode=home] .welcome .cap{display:none}
+ [data-mode=home] .homeFirst{min-height:40px;font-size:15px}
+ [data-mode=home] .arrive{min-height:calc(93svh - 70px);justify-content:center}
+ [data-mode=home] .arrHero img{height:clamp(156px,40svh,365px)}
+ [data-mode=home] .arrNote{gap:10px;padding:20px 19px 9px}
+ .arrUnder button{min-height:44px}
+ #scene:has(.routeLevels){gap:14px}
+ [data-mode=guide] #scene .left{width:clamp(min(89vw,305px),calc(100svh - 392px),min(93vw,442px));max-width:none}
+ [data-mode=guide] #scene .panel{order:0;padding:8px 13px 3px;gap:8px;max-width:458px}
+ [data-mode=guide] .routeLevels{gap:10px}
+ [data-mode=guide] .postLead{margin:-3px 1px -6px}
+ [data-mode=guide] .routeFoot{margin-top:-7px}
+ [data-mode=guide] #scene .panel:not(:has(details[open])){display:grid;grid-template-columns:1fr auto;align-items:center}
+ [data-mode=guide] #scene .panel :is(.postLead,.routeLevels){grid-column:1/-1}
+ [data-mode=guide] .challengeShelf:not([open]){border-bottom:0;border-top:0}
+ [data-mode=guide] .challengeShelf:not([open]) summary{font-size:14px;text-align:left;white-space:nowrap}
+ [data-mode=guide] #scene .routeFoot{margin:3px 0 0}
+ [data-mode=guide] #scene .routeFoot button{font-size:14px}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button){display:flex}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button) .challengeShelf:not([open]) summary{text-align:center}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button) .routeFoot{margin-top:-8px;border-top:1px dashed #d2b888}
+ .pgStart,.routeChoice{grid-template-columns:clamp(48px,14vw,63px) minmax(0,1fr) auto;gap:8px;padding:3px 9px 3px 5px;border-radius:14px}
+ .routeChoice{grid-template-columns:clamp(50px,15vw,68px) minmax(0,1fr) auto 9px;gap:6px}
+ .pgStart b,.routeChoice b{font-size:18px}
+ .pgStart small,.routeChoice small{font-size:13px;line-height:1.35;margin-top:2px}
+ .routeChoice em{font-size:13px;padding:4px 7px}
+ .routeChoice i{font-size:24px}
+ .routeFoot button,.postGames .option b,[data-mode=guide] .challengeShelf summary{font-size:15px}
+ .postGames .option small{font-size:12px}
+}
+@media(max-width:410px){
+ body:not(:has(.arrive)) #brand{display:none}
+ .shell .brand h1{letter-spacing:0}
+ #exit>span{display:none}
+}
+@media(max-width:369px){
+ #tools,.shell header{gap:3px}
+ body .shell #tools .glass{padding:3px 5px;min-height:40px;min-width:38px;font-size:13px}
+ body .shell #tools .glass.gold{gap:1px}
+ #tools .glass.gold svg{width:16px}
+ [data-mode=home] .arrNote{gap:6px;padding:16px 14px 5px}
+ .routeChoice{grid-template-columns:48px minmax(0,1fr) auto 8px;gap:4px;padding-right:7px}
+ .routeChoice b{font-size:17px}
+ .pgStart b{font-size:15px}
+ .pgStart{gap:4px;grid-template-columns:43px minmax(0,1fr) auto;padding:5px 7px 5px 3px}
+ .pgPrimer{font-size:13px}
+ [data-mode=guide] .challengeShelf:not([open]) summary,[data-mode=guide] #scene .routeFoot button{font-size:13px;letter-spacing:0}
+ [data-mode=home] .nightPath{grid-template-columns:1.18fr 1fr 1fr;gap:6px}
+ [data-mode=home] .nightPath small{white-space:normal;text-wrap:balance}
+ [data-mode=home] .arrUnder button{font-size:14px}
+
+ .pgStart small,.routeChoice small{font-size:12px}
+ .routeFoot button,.postGames .option b{font-size:14px}
+ .routeChoice em{padding:4px 5px}
+ .postGames .option small{font-size:11px}
+}
+/* Short portrait webviews keep the three levels together. The optional links can scroll. */
+@media(max-width:800px) and (max-height:665px){
+ [data-mode=guide] #scene .left{width:min(90vw,clamp(255px,calc(100svh - 323px),305px))}
+ [data-mode=guide] #scene .routeLevels{gap:7px}
+ [data-mode=guide] #scene .routeChoice{grid-template-columns:48px minmax(0,1fr) auto 8px;padding-block:2px}
+ [data-mode=guide] #scene .routeChoice small{font-size:12px}
+ [data-mode=guide] #scene .postLead{margin-top:-8px}
+}
+@media(min-width:370px) and (max-width:550px) and (max-height:760px){
+ [data-mode=guide] #scene .left{width:min(88vw,clamp(304px,calc(100svh - 410px),343px))}
+ [data-mode=guide] #scene .routeChoice{grid-template-columns:54px minmax(0,1fr) auto 9px}
+ [data-mode=guide] #scene .routeLevels{gap:8px}
+}
+@media(min-width:411px) and (max-width:487px){
+ body:not([data-mode=home]):not([data-mode=guide]) .brand:has(h1) #brand{display:none}
+}
+@media(min-width:801px) and (max-width:940px){
+ #tools .glass{gap:4px;padding-inline:9px}
+ #tools .glass span{display:none}
+}
+@media(max-width:800px){
+ .routeFoot:has(button+button){grid-column:1/-1}
+ .panel:has(.routeFoot button+button) .challengeShelf{grid-column:1/-1}
+}
+@media(max-width:800px){
+ [data-mode=guide] #scene .panel>*{width:100%}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button):not(:has(details[open])){display:grid;grid-template-columns:auto 1fr}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button):not(:has(details[open])) .challengeShelf{grid-column:1}
+ [data-mode=guide] #scene .panel:has(.routeFoot button + button):not(:has(details[open])) .routeFoot{grid-column:2;justify-content:flex-end}
+ [data-mode=guide] #scene .routeFoot button{font-size:clamp(12px,3.5vw,15px)}
+}
+@media(max-width:550px) and (max-height:775px){
+ [data-mode=home] .welcome .mascot{width:min(21%,72px)}
+ [data-mode=home] .welcome .cap{display:none}
+ [data-mode=home] .welcome h2{margin:2px 0 6px;font-size:20px}
+ [data-mode=home] .welcome{margin:0 0 10px}
+ [data-mode=home] .homeFirst{min-height:40px;padding:4px 13px;font-size:15px}
+ [data-mode=home] .portals{gap:14px;--portrait:clamp(64px,18vw,72px)}
+ [data-mode=home] .nightPath{margin-top:16px}
+ [data-mode=home] .foot{margin-top:13px}
+}
+#box:has(#pmBoard){width:min(96vw,490px);max-height:96dvh;padding:clamp(11px,3.6vw,22px);overflow-x:hidden}
+#pmBoard{display:grid;gap:clamp(10px,1.8dvh,15px);min-width:0;width:100%;color:#153e3c}
+#pmBoard .bar{font-size:14px;color:#176453;font-weight:750;letter-spacing:.045em}
+#pmBoard .close{width:44px;height:44px;flex-shrink:0}
+#pmBoard h2{font-size:clamp(20px,5.7vw,27px);text-align:center;outline:none;line-height:1.32;text-wrap:balance}
+#pmBoard p{font-size:clamp(14px,3.7vw,16px);line-height:1.48;margin:0;text-align:left}
+#pmBoard .primary{min-height:48px}
+.pmPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2.5vw,14px)}
+.pmSpot{display:flex;flex-direction:column;align-items:center;gap:5px;border:1.5px solid #d3dcc8;background:linear-gradient(#e4f5ed,#fff9e7 62%);border-radius:18px;text-align:center;padding:9px clamp(8px,2.6vw,13px) 13px;min-width:0}
+.pmTap{border:2px solid #edbc72;box-shadow:0 4px #ac642f;min-height:92px;justify-content:center;cursor:pointer}
+.pmTap:active{box-shadow:0 2px #914622}
+.pmArt{width:100%;height:clamp(90px,min(33vw,21dvh),177px);display:grid;place-items:center}
+.pmArt img{height:100%;width:100%;min-height:0;min-width:0;filter:drop-shadow(0 4px 4px #24422d38)}
+.pmName{display:flex;align-items:baseline;gap:6px;font-size:clamp(18px,5vw,22px);font-family:var(--serif);line-height:1.18}
+.pmName small{font:500 14px/1.1 system-ui;color:#725735}
+.pmWord{color:#924118;font-size:17px;font-weight:800}
+.pmMeta{font-size:14px;font-weight:700;color:#20645c}
+.pmNote,.pmEnd,.pmHint{border-radius:16px;padding:11px;background:#e5f4ea;display:flex;align-items:center;gap:10px}
+.pmNote img,.pmEnd img{width:20%;height:auto;flex-shrink:0}
+#pmBoard .pmHint{color:#84421b;background:#ffefcf;font-weight:600}
+.pmRight{border:2px solid #128569;background:linear-gradient(#ebffe9,#bcebd6);box-shadow:0 3px #10634e}
+.pmMiss{background:#ffede2;border-color:#dd7f59}
+.pmHelp{color:#155e53;min-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:5px}
+.pmEnd{background:linear-gradient(#ffedbd,#ffdb98);color:#623319}
+.pmEnd img{width:36%}.pmEnd b{font-size:24px}
+@media(max-height:660px){
+ #box:has(#pmBoard){padding:10px 12px}
+ #pmBoard{gap:7px}#pmBoard p{font-size:14px;line-height:1.37}
+ .pmSpot{padding:6px 8px 9px;gap:3px}.pmArt{height:min(16dvh,29vw)}
+ .pmNote,.pmHint{padding:8px}.pmNote img{width:17%}
+}
+@media(prefers-reduced-motion:no-preference){
+ .pmRight .pmArt img{animation:pmJump .42s ease-out}
+ @keyframes pmJump{45%{transform:translateY(-8%) rotate(4deg)}}
+ .pmMiss{animation:shake .26s ease-out}
+}
+.pmRight{position:relative}.pmSeal{position:absolute;z-index:1;top:4px;right:4px;padding:3px 8px;color:#fffbe9;background:#116850;border-radius:10px;line-height:1.35;font-weight:800;font-size:13px;box-shadow:0 2px 4px #21403140;transform:rotate(5deg)}
+.pmLeaf{border:1px solid #d2dfc9;background:#f3f8ec;border-radius:15px;padding:0 12px;color:#1a5145}
+.pmLeaf summary{cursor:pointer;line-height:1.42;font-size:16px;font-weight:800;padding:13px 0}
+.pmLeaf small{display:inline-block;color:#88491c;background:#ffebc1;border-radius:9px;font-size:12px;padding:2px 5px;margin-left:6px}
+.pmLeaf div{display:flex;gap:9px;align-items:center;margin:10px 0}
+.pmLeaf img{width:23%;height:auto}
+.pmLeaf[open]{background:#fff9ea;border-color:#dfbc7c}
 #lanternShare{padding:0;display:grid;place-items:center;width:46px;min-height:44px}
 #lanternShare svg{width:21px;height:21px}
 .invitation{display:grid;gap:12px;place-items:center;text-align:center;padding:0 min(3vw,18px) 5px;min-width:0}
@@ -797,7 +1008,7 @@ body[data-mode=home]:has(.arrive) .shore:after{background:linear-gradient(#00193
 <body><div class="shore"></div><div id="motes" aria-hidden="true"></div>
 <div class="shell"><header><button class="brand" onclick="home()" aria-label="回到灯城"><span id="brand"></span><div><small>云上奇门</small><h1 id="title">灯城夜巡</h1></div></button><nav id="tools"></nav></header>
 <main id="scene"></main></div><div id="fr"></div><dialog id="box"></dialog><div id="toast" role="status"></div><canvas id="fx"></canvas>
-<script>const DB={"charts": [{"pillars": ["丙午", "庚子", "丁巳", "庚戌"], "dun": "阴", "ju": 3, "xun_shou": "甲辰", "xun_yi": "壬", "kongwang": ["寅", "卯"], "maxing": "申", "zhifu_star": "天任", "zhifu_palace": 1, "zhishi_door": "生门", "zhishi_palace": 2, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "值符", "star": "天任", "door": "景门", "heaven": "壬", "earth": "庚", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "九天", "star": "天冲", "door": "死门", "heaven": "戊", "earth": "壬", "hidden": "辛", "kongwang": true, "maxing": false, "harms": ["空亡◎"]}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "九地", "star": "天辅", "door": "惊门", "heaven": "乙", "earth": "戊", "hidden": "己丙", "kongwang": true, "maxing": false, "harms": ["地盘戊击刑", "惊门迫", "空亡◎"]}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "玄武", "star": "天英", "door": "开门", "heaven": "辛", "earth": "乙", "hidden": "癸", "kongwang": false, "maxing": false, "harms": ["天干辛入墓", "开门迫"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "白虎", "star": "天芮", "door": "休门", "heaven": "己丙", "earth": "辛", "hidden": "丁", "kongwang": false, "maxing": false, "harms": ["地盘辛击刑", "休门迫"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "六合", "star": "天柱", "door": "生门", "heaven": "癸", "earth": "己丙", "hidden": "庚", "kongwang": false, "maxing": true, "harms": ["天干癸入墓", "地盘己击刑"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "太阴", "star": "天心", "door": "伤门", "heaven": "丁", "earth": "癸", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "螣蛇", "star": "天蓬", "door": "杜门", "heaven": "庚", "earth": "丁", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-09 19:57"}, {"pillars": ["丙午", "庚子", "庚申", "丁亥"], "dun": "阴", "ju": 7, "xun_shou": "甲申", "xun_yi": "庚", "kongwang": ["午", "未"], "maxing": "巳", "zhifu_star": "天芮", "zhifu_palace": 1, "zhishi_door": "死门", "zhishi_palace": 2, "day_stem": "庚", "day_lookup": "庚", "raw_hour_stem": "丁", "hour_stem": "丁", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "值符", "star": "天芮", "door": "休门", "heaven": "癸庚", "earth": "丁", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "九天", "star": "天柱", "door": "生门", "heaven": "戊", "earth": "乙", "hidden": "丙", "kongwang": false, "maxing": false, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "九地", "star": "天心", "door": "伤门", "heaven": "己", "earth": "壬", "hidden": "癸庚", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "玄武", "star": "天蓬", "door": "杜门", "heaven": "丁", "earth": "辛", "hidden": "戊", "kongwang": false, "maxing": true, "harms": ["地盘辛入墓"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "白虎", "star": "天任", "door": "景门", "heaven": "乙", "earth": "丙", "hidden": "己", "kongwang": true, "maxing": false, "harms": ["空亡◎"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "六合", "star": "天冲", "door": "死门", "heaven": "壬", "earth": "癸庚", "hidden": "丁", "kongwang": true, "maxing": false, "harms": ["地盘癸入墓", "空亡◎"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "太阴", "star": "天辅", "door": "惊门", "heaven": "辛", "earth": "戊", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "螣蛇", "star": "天英", "door": "开门", "heaven": "丙", "earth": "己", "hidden": "壬", "kongwang": false, "maxing": false, "harms": ["天干丙入墓"]}}, "stamp": "2026-12-12 21:41"}, {"pillars": ["丙午", "庚子", "丁丑", "庚子"], "dun": "阳", "ju": 4, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "寅", "zhifu_star": "天柱", "zhifu_palace": 6, "zhishi_door": "惊门", "zhishi_palace": 4, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "螣蛇", "star": "天心", "door": "杜门", "heaven": "庚", "earth": "丁", "hidden": "癸", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "太阴", "star": "天蓬", "door": "景门", "heaven": "丁", "earth": "壬", "hidden": "丙己", "kongwang": false, "maxing": true, "harms": ["天干丁入墓"]}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "六合", "star": "天任", "door": "死门", "heaven": "壬", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "白虎", "star": "天冲", "door": "惊门", "heaven": "乙", "earth": "戊", "hidden": "庚", "kongwang": true, "maxing": false, "harms": ["惊门迫", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "玄武", "star": "天辅", "door": "开门", "heaven": "戊", "earth": "癸", "hidden": "丁", "kongwang": false, "maxing": false, "harms": []}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "九地", "star": "天英", "door": "休门", "heaven": "癸", "earth": "丙己", "hidden": "壬", "kongwang": false, "maxing": false, "harms": ["天干癸入墓", "地盘己击刑"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "九天", "star": "天芮", "door": "生门", "heaven": "丙己", "earth": "辛", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "值符", "star": "天柱", "door": "伤门", "heaven": "辛", "earth": "庚", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-28 23:19"}, {"pillars": ["丙午", "庚子", "丁巳", "庚子"], "dun": "阴", "ju": 2, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "寅", "zhifu_star": "天任", "zhifu_palace": 9, "zhishi_door": "生门", "zhishi_palace": 2, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "白虎", "star": "天芮", "door": "景门", "heaven": "戊丁", "earth": "己", "hidden": "癸", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "六合", "star": "天柱", "door": "死门", "heaven": "壬", "earth": "辛", "hidden": "己", "kongwang": false, "maxing": true, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "太阴", "star": "天心", "door": "惊门", "heaven": "癸", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": ["惊门迫"]}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "螣蛇", "star": "天蓬", "door": "开门", "heaven": "己", "earth": "丙", "hidden": "乙", "kongwang": true, "maxing": false, "harms": ["开门迫", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "值符", "star": "天任", "door": "休门", "heaven": "辛", "earth": "庚", "hidden": "丙", "kongwang": false, "maxing": false, "harms": ["天干辛击刑", "休门迫"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "九天", "star": "天冲", "door": "生门", "heaven": "乙", "earth": "戊丁", "hidden": "庚", "kongwang": false, "maxing": false, "harms": []}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "九地", "star": "天辅", "door": "伤门", "heaven": "丙", "earth": "壬", "hidden": "戊丁", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "玄武", "star": "天英", "door": "杜门", "heaven": "庚", "earth": "癸", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-08 23:00"}, {"pillars": ["乙巳", "癸未", "丙申", "戊戌"], "dun": "阴", "ju": 7, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "申", "zhifu_star": "天辅", "zhifu_palace": 7, "zhishi_door": "杜门", "zhishi_palace": 9, "day_stem": "丙", "day_lookup": "丙", "raw_hour_stem": "戊", "hour_stem": "戊", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "九地", "star": "天芮", "door": "开门", "heaven": "癸庚", "earth": "丁", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "玄武", "star": "天柱", "door": "休门", "heaven": "戊", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "白虎", "star": "天心", "door": "生门", "heaven": "己", "earth": "壬", "hidden": "丙", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "六合", "star": "天蓬", "door": "伤门", "heaven": "丁", "earth": "辛", "hidden": "癸庚", "kongwang": true, "maxing": false, "harms": ["地盘辛入墓", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "太阴", "star": "天任", "door": "杜门", "heaven": "乙", "earth": "丙", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "螣蛇", "star": "天冲", "door": "景门", "heaven": "壬", "earth": "癸庚", "hidden": "己", "kongwang": false, "maxing": true, "harms": ["地盘癸入墓"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "值符", "star": "天辅", "door": "死门", "heaven": "辛", "earth": "戊", "hidden": "丁", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "九天", "star": "天英", "door": "惊门", "heaven": "丙", "earth": "己", "hidden": "乙", "kongwang": false, "maxing": false, "harms": ["天干丙入墓"]}}, "stamp": "2025-07-26 19:00"}], "door": {"1": "休门", "8": "生门", "3": "伤门", "4": "杜门", "9": "景门", "2": "死门", "7": "惊门", "6": "开门"}, "star": {"1": "天蓬", "8": "天任", "3": "天冲", "4": "天辅", "9": "天英", "2": "天芮", "7": "天柱", "6": "天心", "5": "天禽"}, "ring": [1, 8, 3, 4, 9, 2, 7, 6], "gen": {"木": "火", "火": "土", "土": "金", "金": "水", "水": "木"}, "ke": {"木": "土", "土": "水", "水": "火", "火": "金", "金": "木"}},art={"sc00": "media/8a2c2fc9e56e12c80537.webp", "sc10": "media/585af7c037892411ce9e.webp", "sc11": "media/d874381f7a3b6c908360.webp", "sc20": "media/e4f26f0df53b832ca6b1.webp", "m00": "media/ac808614b2f35f0734b8.webp", "m01": "media/056965fbfca0faf5568d.webp", "m02": "media/41cf0b741c4096bdc863.webp", "m20": "media/9fd540e352e667f57b22.webp", "m21": "media/a198927438c0b26be81b.webp", "m22": "media/2e88197d5e2903fb06be.webp", "receipt": "media/70736d780ed0200df3f8.webp", "book": "media/444d95a59458971d8390.webp", "photo": "media/e4186cebb1d9ea3b1ab6.webp", "voice": "media/32203b0e01d16e7728dd.webp", "key": "media/a6bce077d95789b460f7.webp", "slip": "media/93e70c3f95c98a36ff0f.webp", "poster": "media/bee505c955931fae93de.webp", "clock": "media/5af2942f5cc50a737b95.webp", "draft": "media/d1af7705d1b113c168c5.webp", "glass": "media/d27a39725dfb49a8703c.webp", "desk": "media/c0993d451c9d9a126411.webp", "shore": "media/c3708c78dd4928a84b7a.webp", "nmbloom": "media/e56b40ef5036dc44dbc2.webp", "nmsleep": "media/59c1adab20a8befdc5d3.webp", "nmpost": "media/3f77229fb8f5d4c5c432.webp", "nmjade": "media/6c90638963805c2f7160.webp", "face0": "media/13f4a479fff0b7e31c1c.webp", "face1": "media/dfb5f75c22155258d257.webp", "face2": "media/222201b449f865b88867.webp", "face3": "media/da49567425f01ffa26d0.webp", "face4": "media/b292c8bbdc49ad4c952f.webp", "role0": "media/6fc625c97e2d6ac064e6.webp", "role1": "media/f182fcadfcf1eb5dbdc9.webp", "role2": "media/210c57b41be869144927.webp", "role3": "media/a72d3807dc08dcbf21a6.webp", "role4": "media/3addd8b7bbb68a6467a6.webp", "role5": "media/08c7db7a21168b0a8c12.webp", "role6": "media/7de21f2a555bb1e64f57.webp", "role7": "media/66577fb9ad16a117363b.webp", "role8": "media/c16e63eac5b3d46240e0.webp", "role9": "media/3e47a0e8d7079838de69.webp", "role10": "media/829bf51ccfaee9c25b11.webp", "role11": "media/ed88578faccf2afac177.webp", "role12": "media/5af94742e13642de8fcb.webp", "role13": "media/3b65f9450756ea406ea3.webp", "role14": "media/2db762f9c073b58f5273.webp", "role15": "media/cf78d2c56f44870110db.webp", "role16": "media/40715abc55647d5b04c0.webp", "role17": "media/ae73da1ed090f2f569b0.webp", "role18": "media/0f5563664925553a3466.webp", "role19": "media/522c92e35a1e07b938a0.webp", "role20": "media/e17d6af65315b6231f2e.webp", "role21": "media/4e15b4c9bdcd0905f60a.webp", "role22": "media/9bcb099a31b4178326bb.webp", "role23": "media/6e514665fe68df50c5f3.webp", "role24": "media/5b580dc032e4b775636b.webp", "1": "media/4ccbcf895abc6af9a2c9.webp", "map1": "media/4cdaca7a6a2a31612028.webp", "8": "media/0ca2282cb33a968a3ce0.webp", "map8": "media/22973ba8cd3861154e12.webp", "3": "media/c4a7f114e0e350204752.webp", "map3": "media/c2f4acf866ba886d2851.webp", "4": "media/054eadac73aaef41fba7.webp", "map4": "media/dfea9143b85eb9e6ec6c.webp", "9": "media/b8b8990f0c3ce4597ece.webp", "map9": "media/4d96ed875f9efaa488c4.webp", "2": "media/583f1157c20d8c8b4719.webp", "map2": "media/e716c6d5990624856fc1.webp", "7": "media/f6c11f3f5d652402a13e.webp", "map7": "media/db064787aa1690afb36a.webp", "6": "media/2695745a13e3b96c4aef.webp", "map6": "media/83601a1f774da06fdbec.webp", "q1": "media/50b4e1a9d1184b754d95.webp", "q2": "media/d13f56fcb11a6befe1e6.webp", "q3": "media/02b4bb58f25ac16d51fe.webp", "q4": "media/30650b0fc6bf71fea0da.webp", "q5": "media/a1f7f4a312af84c326b6.webp", "q6": "media/01b5ef2eeda14b11ebfa.webp", "q7": "media/ef285e13106c89700207.webp", "q8": "media/19fed5d961d251cf0cf0.webp", "q9": "media/84ccf43611e73aa9d3d7.webp", "song": "media/deab03e8a807da4e16f6.mp3", "podium": "media/1dacb119d94c4bdf7839.webp", "badge": "media/c426ecd95825103448d2.webp", "wave00": "media/449b831837c040109837.webp", "welcome": "media/449b831837c040109837.webp", "flame1": "media/f2d6fab4166d6c7be4e5.webp", "flame2": "media/5c040ba7316d593b065e.webp", "flame3": "media/3ccc6755c06a5991f3c8.webp", "flame4": "media/f9213145bf488969a131.webp", "flame5": "media/00e9822569c45da81193.webp", "flame6": "media/8cd09b8ac3a8e4a1d258.webp", "flame7": "media/16b8f5888a447d578a4b.webp", "flame8": "media/8f9fc111b42eedbbbc35.webp", "flame9": "media/98fccaf61679677ed345.webp", "startled": "media/222201b449f865b88867.webp", "seat00": "media/29c116ca647f5d7569a7.webp", "seat01": "media/06fffb483c0a8116c01f.webp", "seat02": "media/3ef42e2a78e99d07d3b6.webp", "seat10": "media/278a7ac2bf9722c579e5.webp", "seat11": "media/34d9794348df1c9fe47c.webp", "seat12": "media/d5c434f157159add58a7.webp", "seat20": "media/54ea9320f5ef674b93c9.webp", "seat21": "media/fb4b357c442f5541b401.webp", "seat22": "media/6cf3bf6e1864518af02f.webp", "seat30": "media/3f182819cd430f9013da.webp", "seat31": "media/4382ea289050ad46a978.webp", "seat32": "media/e3bee2f7d8055e686c9b.webp", "seat40": "media/e4336c5708663bfceacd.webp", "seat41": "media/61873877e719f79f3417.webp", "seat42": "media/c448c9117c3000c0ac93.webp", "jadeLake": "media/f032519e92c2372e1f54.webp", "way": "media/46791aecef716ee006a9.webp", "gate1": "media/41c0d69c153c9af89174.webp", "gate8": "media/ca2b433755e1ba62faf7.webp", "gate3": "media/2682b6a008d247e8f2ad.webp", "gate4": "media/0255e0da109370c1b455.webp", "gate9": "media/79537462395f09047215.webp", "gate2": "media/8c2d6ab934cd2f5fd5ef.webp", "gate7": "media/e19144e15946feeb7fab.webp", "gate6": "media/29b03877cc914cccf796.webp"};window.tune=art.song;
+<script>const DB={"charts": [{"pillars": ["丙午", "庚子", "丁巳", "庚戌"], "dun": "阴", "ju": 3, "xun_shou": "甲辰", "xun_yi": "壬", "kongwang": ["寅", "卯"], "maxing": "申", "zhifu_star": "天任", "zhifu_palace": 1, "zhishi_door": "生门", "zhishi_palace": 2, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "值符", "star": "天任", "door": "景门", "heaven": "壬", "earth": "庚", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "九天", "star": "天冲", "door": "死门", "heaven": "戊", "earth": "壬", "hidden": "辛", "kongwang": true, "maxing": false, "harms": ["空亡◎"]}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "九地", "star": "天辅", "door": "惊门", "heaven": "乙", "earth": "戊", "hidden": "己丙", "kongwang": true, "maxing": false, "harms": ["地盘戊击刑", "惊门迫", "空亡◎"]}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "玄武", "star": "天英", "door": "开门", "heaven": "辛", "earth": "乙", "hidden": "癸", "kongwang": false, "maxing": false, "harms": ["天干辛入墓", "开门迫"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "白虎", "star": "天芮", "door": "休门", "heaven": "己丙", "earth": "辛", "hidden": "丁", "kongwang": false, "maxing": false, "harms": ["地盘辛击刑", "休门迫"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "六合", "star": "天柱", "door": "生门", "heaven": "癸", "earth": "己丙", "hidden": "庚", "kongwang": false, "maxing": true, "harms": ["天干癸入墓", "地盘己击刑"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "太阴", "star": "天心", "door": "伤门", "heaven": "丁", "earth": "癸", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "螣蛇", "star": "天蓬", "door": "杜门", "heaven": "庚", "earth": "丁", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-09 19:57"}, {"pillars": ["丙午", "庚子", "庚申", "丁亥"], "dun": "阴", "ju": 7, "xun_shou": "甲申", "xun_yi": "庚", "kongwang": ["午", "未"], "maxing": "巳", "zhifu_star": "天芮", "zhifu_palace": 1, "zhishi_door": "死门", "zhishi_palace": 2, "day_stem": "庚", "day_lookup": "庚", "raw_hour_stem": "丁", "hour_stem": "丁", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "值符", "star": "天芮", "door": "休门", "heaven": "癸庚", "earth": "丁", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "九天", "star": "天柱", "door": "生门", "heaven": "戊", "earth": "乙", "hidden": "丙", "kongwang": false, "maxing": false, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "九地", "star": "天心", "door": "伤门", "heaven": "己", "earth": "壬", "hidden": "癸庚", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "玄武", "star": "天蓬", "door": "杜门", "heaven": "丁", "earth": "辛", "hidden": "戊", "kongwang": false, "maxing": true, "harms": ["地盘辛入墓"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "白虎", "star": "天任", "door": "景门", "heaven": "乙", "earth": "丙", "hidden": "己", "kongwang": true, "maxing": false, "harms": ["空亡◎"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "六合", "star": "天冲", "door": "死门", "heaven": "壬", "earth": "癸庚", "hidden": "丁", "kongwang": true, "maxing": false, "harms": ["地盘癸入墓", "空亡◎"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "太阴", "star": "天辅", "door": "惊门", "heaven": "辛", "earth": "戊", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "螣蛇", "star": "天英", "door": "开门", "heaven": "丙", "earth": "己", "hidden": "壬", "kongwang": false, "maxing": false, "harms": ["天干丙入墓"]}}, "stamp": "2026-12-12 21:41"}, {"pillars": ["丙午", "庚子", "丁丑", "庚子"], "dun": "阳", "ju": 4, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "寅", "zhifu_star": "天柱", "zhifu_palace": 6, "zhishi_door": "惊门", "zhishi_palace": 4, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "螣蛇", "star": "天心", "door": "杜门", "heaven": "庚", "earth": "丁", "hidden": "癸", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "太阴", "star": "天蓬", "door": "景门", "heaven": "丁", "earth": "壬", "hidden": "丙己", "kongwang": false, "maxing": true, "harms": ["天干丁入墓"]}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "六合", "star": "天任", "door": "死门", "heaven": "壬", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "白虎", "star": "天冲", "door": "惊门", "heaven": "乙", "earth": "戊", "hidden": "庚", "kongwang": true, "maxing": false, "harms": ["惊门迫", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "玄武", "star": "天辅", "door": "开门", "heaven": "戊", "earth": "癸", "hidden": "丁", "kongwang": false, "maxing": false, "harms": []}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "九地", "star": "天英", "door": "休门", "heaven": "癸", "earth": "丙己", "hidden": "壬", "kongwang": false, "maxing": false, "harms": ["天干癸入墓", "地盘己击刑"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "九天", "star": "天芮", "door": "生门", "heaven": "丙己", "earth": "辛", "hidden": "乙", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "值符", "star": "天柱", "door": "伤门", "heaven": "辛", "earth": "庚", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-28 23:19"}, {"pillars": ["丙午", "庚子", "丁巳", "庚子"], "dun": "阴", "ju": 2, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "寅", "zhifu_star": "天任", "zhifu_palace": 9, "zhishi_door": "生门", "zhishi_palace": 2, "day_stem": "丁", "day_lookup": "丁", "raw_hour_stem": "庚", "hour_stem": "庚", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "白虎", "star": "天芮", "door": "景门", "heaven": "戊丁", "earth": "己", "hidden": "癸", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "六合", "star": "天柱", "door": "死门", "heaven": "壬", "earth": "辛", "hidden": "己", "kongwang": false, "maxing": true, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "太阴", "star": "天心", "door": "惊门", "heaven": "癸", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": ["惊门迫"]}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "螣蛇", "star": "天蓬", "door": "开门", "heaven": "己", "earth": "丙", "hidden": "乙", "kongwang": true, "maxing": false, "harms": ["开门迫", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "值符", "star": "天任", "door": "休门", "heaven": "辛", "earth": "庚", "hidden": "丙", "kongwang": false, "maxing": false, "harms": ["天干辛击刑", "休门迫"]}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "九天", "star": "天冲", "door": "生门", "heaven": "乙", "earth": "戊丁", "hidden": "庚", "kongwang": false, "maxing": false, "harms": []}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "九地", "star": "天辅", "door": "伤门", "heaven": "丙", "earth": "壬", "hidden": "戊丁", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "玄武", "star": "天英", "door": "杜门", "heaven": "庚", "earth": "癸", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}}, "stamp": "2026-12-08 23:00"}, {"pillars": ["乙巳", "癸未", "丙申", "戊戌"], "dun": "阴", "ju": 7, "xun_shou": "甲午", "xun_yi": "辛", "kongwang": ["辰", "巳"], "maxing": "申", "zhifu_star": "天辅", "zhifu_palace": 7, "zhishi_door": "杜门", "zhishi_palace": 9, "day_stem": "丙", "day_lookup": "丙", "raw_hour_stem": "戊", "hour_stem": "戊", "palaces": {"1": {"palace": 1, "name": "坎一宫", "elem": "水", "pos": "正下/北", "branches": ["子"], "god": "九地", "star": "天芮", "door": "开门", "heaven": "癸庚", "earth": "丁", "hidden": "壬", "kongwang": false, "maxing": false, "harms": []}, "8": {"palace": 8, "name": "艮八宫", "elem": "土", "pos": "左下/东北", "branches": ["丑", "寅"], "god": "玄武", "star": "天柱", "door": "休门", "heaven": "戊", "earth": "乙", "hidden": "辛", "kongwang": false, "maxing": false, "harms": []}, "3": {"palace": 3, "name": "震三宫", "elem": "木", "pos": "正左/东", "branches": ["卯"], "god": "白虎", "star": "天心", "door": "生门", "heaven": "己", "earth": "壬", "hidden": "丙", "kongwang": false, "maxing": false, "harms": []}, "4": {"palace": 4, "name": "巽四宫", "elem": "木", "pos": "左上/东南", "branches": ["辰", "巳"], "god": "六合", "star": "天蓬", "door": "伤门", "heaven": "丁", "earth": "辛", "hidden": "癸庚", "kongwang": true, "maxing": false, "harms": ["地盘辛入墓", "空亡◎"]}, "9": {"palace": 9, "name": "离九宫", "elem": "火", "pos": "正上/南", "branches": ["午"], "god": "太阴", "star": "天任", "door": "杜门", "heaven": "乙", "earth": "丙", "hidden": "戊", "kongwang": false, "maxing": false, "harms": []}, "2": {"palace": 2, "name": "坤二宫", "elem": "土", "pos": "右上/西南", "branches": ["未", "申"], "god": "螣蛇", "star": "天冲", "door": "景门", "heaven": "壬", "earth": "癸庚", "hidden": "己", "kongwang": false, "maxing": true, "harms": ["地盘癸入墓"]}, "7": {"palace": 7, "name": "兑七宫", "elem": "金", "pos": "正右/西", "branches": ["酉"], "god": "值符", "star": "天辅", "door": "死门", "heaven": "辛", "earth": "戊", "hidden": "丁", "kongwang": false, "maxing": false, "harms": []}, "6": {"palace": 6, "name": "乾六宫", "elem": "金", "pos": "右下/西北", "branches": ["戌", "亥"], "god": "九天", "star": "天英", "door": "惊门", "heaven": "丙", "earth": "己", "hidden": "乙", "kongwang": false, "maxing": false, "harms": ["天干丙入墓"]}}, "stamp": "2025-07-26 19:00"}], "door": {"1": "休门", "8": "生门", "3": "伤门", "4": "杜门", "9": "景门", "2": "死门", "7": "惊门", "6": "开门"}, "star": {"1": "天蓬", "8": "天任", "3": "天冲", "4": "天辅", "9": "天英", "2": "天芮", "7": "天柱", "6": "天心", "5": "天禽"}, "ring": [1, 8, 3, 4, 9, 2, 7, 6], "gen": {"木": "火", "火": "土", "土": "金", "金": "水", "水": "木"}, "ke": {"木": "土", "土": "水", "水": "火", "火": "金", "金": "木"}},art={"sc00":"media/8a2c2fc9e56e12c80537.webp","sc10":"media/585af7c037892411ce9e.webp","sc11":"media/d874381f7a3b6c908360.webp","sc20":"media/e4f26f0df53b832ca6b1.webp","m00":"media/ac808614b2f35f0734b8.webp","m01":"media/056965fbfca0faf5568d.webp","m02":"media/41cf0b741c4096bdc863.webp","m20":"media/9fd540e352e667f57b22.webp","m21":"media/a198927438c0b26be81b.webp","m22":"media/2e88197d5e2903fb06be.webp","receipt":"media/70736d780ed0200df3f8.webp","book":"media/444d95a59458971d8390.webp","photo":"media/e4186cebb1d9ea3b1ab6.webp","voice":"media/32203b0e01d16e7728dd.webp","key":"media/a6bce077d95789b460f7.webp","slip":"media/93e70c3f95c98a36ff0f.webp","poster":"media/bee505c955931fae93de.webp","clock":"media/5af2942f5cc50a737b95.webp","draft":"media/d1af7705d1b113c168c5.webp","glass":"media/d27a39725dfb49a8703c.webp","desk":"media/c0993d451c9d9a126411.webp","shore":"media/c3708c78dd4928a84b7a.webp","nmbloom":"media/e56b40ef5036dc44dbc2.webp","nmsleep":"media/59c1adab20a8befdc5d3.webp","nmpost":"media/3f77229fb8f5d4c5c432.webp","nmjade":"media/6c90638963805c2f7160.webp","face0":"media/13f4a479fff0b7e31c1c.webp","face1":"media/dfb5f75c22155258d257.webp","face2":"media/222201b449f865b88867.webp","face3":"media/da49567425f01ffa26d0.webp","face4":"media/b292c8bbdc49ad4c952f.webp","role0":"media/6fc625c97e2d6ac064e6.webp","role1":"media/f182fcadfcf1eb5dbdc9.webp","role2":"media/210c57b41be869144927.webp","role3":"media/a72d3807dc08dcbf21a6.webp","role4":"media/3addd8b7bbb68a6467a6.webp","role5":"media/08c7db7a21168b0a8c12.webp","role6":"media/7de21f2a555bb1e64f57.webp","role7":"media/66577fb9ad16a117363b.webp","role8":"media/c16e63eac5b3d46240e0.webp","role9":"media/3e47a0e8d7079838de69.webp","role10":"media/829bf51ccfaee9c25b11.webp","role11":"media/ed88578faccf2afac177.webp","role12":"media/5af94742e13642de8fcb.webp","role13":"media/3b65f9450756ea406ea3.webp","role14":"media/2db762f9c073b58f5273.webp","role15":"media/cf78d2c56f44870110db.webp","role16":"media/40715abc55647d5b04c0.webp","role17":"media/ae73da1ed090f2f569b0.webp","role18":"media/0f5563664925553a3466.webp","role19":"media/522c92e35a1e07b938a0.webp","role20":"media/e17d6af65315b6231f2e.webp","role21":"media/4e15b4c9bdcd0905f60a.webp","role22":"media/9bcb099a31b4178326bb.webp","role23":"media/6e514665fe68df50c5f3.webp","role24":"media/5b580dc032e4b775636b.webp","1":"media/4ccbcf895abc6af9a2c9.webp","map1":"media/4cdaca7a6a2a31612028.webp","8":"media/0ca2282cb33a968a3ce0.webp","map8":"media/22973ba8cd3861154e12.webp","3":"media/c4a7f114e0e350204752.webp","map3":"media/c2f4acf866ba886d2851.webp","4":"media/054eadac73aaef41fba7.webp","map4":"media/dfea9143b85eb9e6ec6c.webp","9":"media/b8b8990f0c3ce4597ece.webp","map9":"media/4d96ed875f9efaa488c4.webp","2":"media/583f1157c20d8c8b4719.webp","map2":"media/e716c6d5990624856fc1.webp","7":"media/f6c11f3f5d652402a13e.webp","map7":"media/db064787aa1690afb36a.webp","6":"media/2695745a13e3b96c4aef.webp","map6":"media/83601a1f774da06fdbec.webp","q1":"media/50b4e1a9d1184b754d95.webp","q2":"media/d13f56fcb11a6befe1e6.webp","q3":"media/51a890bbad7205925bfe.webp","q4":"media/30650b0fc6bf71fea0da.webp","q5":"media/a1f7f4a312af84c326b6.webp","q6":"media/01b5ef2eeda14b11ebfa.webp","q7":"media/ef285e13106c89700207.webp","q8":"media/19fed5d961d251cf0cf0.webp","q9":"media/84ccf43611e73aa9d3d7.webp","song":"media/deab03e8a807da4e16f6.mp3","podium":"media/1dacb119d94c4bdf7839.webp","badge":"media/c426ecd95825103448d2.webp","wave00":"media/449b831837c040109837.webp","welcome":"media/449b831837c040109837.webp","flame1":"media/f2d6fab4166d6c7be4e5.webp","flame2":"media/5c040ba7316d593b065e.webp","flame3":"media/3ccc6755c06a5991f3c8.webp","flame4":"media/f9213145bf488969a131.webp","flame5":"media/00e9822569c45da81193.webp","flame6":"media/8cd09b8ac3a8e4a1d258.webp","flame7":"media/16b8f5888a447d578a4b.webp","flame8":"media/8f9fc111b42eedbbbc35.webp","flame9":"media/98fccaf61679677ed345.webp","startled":"media/222201b449f865b88867.webp","seat00":"media/29c116ca647f5d7569a7.webp","seat01":"media/06fffb483c0a8116c01f.webp","seat02":"media/3ef42e2a78e99d07d3b6.webp","seat10":"media/278a7ac2bf9722c579e5.webp","seat11":"media/34d9794348df1c9fe47c.webp","seat12":"media/d5c434f157159add58a7.webp","seat20":"media/54ea9320f5ef674b93c9.webp","seat21":"media/fb4b357c442f5541b401.webp","seat22":"media/6cf3bf6e1864518af02f.webp","seat30":"media/3f182819cd430f9013da.webp","seat31":"media/4382ea289050ad46a978.webp","seat32":"media/e3bee2f7d8055e686c9b.webp","seat40":"media/e4336c5708663bfceacd.webp","seat41":"media/61873877e719f79f3417.webp","seat42":"media/c448c9117c3000c0ac93.webp","jadeLake":"media/f032519e92c2372e1f54.webp","way":"media/46791aecef716ee006a9.webp","gate1":"media/41c0d69c153c9af89174.webp","gate8":"media/ca2b433755e1ba62faf7.webp","gate3":"media/2682b6a008d247e8f2ad.webp","gate4":"media/0255e0da109370c1b455.webp","gate9":"media/79537462395f09047215.webp","gate2":"media/8c2d6ab934cd2f5fd5ef.webp","gate7":"media/e19144e15946feeb7fab.webp","gate6":"media/29b03877cc914cccf796.webp"};window.tune=art.song;
 const $=id=>document.getElementById(id),q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],write=(id,v)=>$(id).innerHTML=v,
 ring=DB.ring,grid=[4,9,2,3,5,7,8,1,6],door=DB.door,star=DB.star,
 homeName=['','坎一','坤二','震三','巽四','中五','乾六','兑七','艮八','离九'],dir=['','北','西南','东','东南','中央','西北','西','东北','南'],ele=['','水','土','木','木','土','金','金','土','火'],corner=['','下方','右上','左边','左上','正中','右下','右边','左下','上方'],
@@ -899,6 +1110,7 @@ async function lanternRoom(frame,path){
 
 function nav(){
  write('tools',(mode==='home'?shareTrigger():btn(house+'<span>灯城</span>','home()','glass'))+btn(starIcon+' '+store.marks.length+'<span> · 图鉴</span>','album()','glass gold')+'<button id="sound" aria-label="切换声音" class="glass" onclick="mute()">'+icon(store.sound?'M8 17V5L20 2V14M8 10L20 7M8 17a3 3 0 1 1-3-3h3M20 14a3 3 0 1 1-3-3h3':'M3 3L21 21M8 17V8M8 17a3 3 0 1 1-3-3h3M12 4L20 2V14')+'</button>');
+ $('tools').insertAdjacentHTML('beforeend',btn('新手指南','pocket()','glass arrGuide topGuide'));
  write('brand',img(store.suit?'role'+store.suit:'face4'))
 }
 function closeBox(){$('box').close();pending?.();pending=null}
@@ -921,9 +1133,9 @@ function home(){
  if(routes>=8||store.marks.includes('glow'))n[0]=true;
 
  let act=n.indexOf(false);
- let cards=titles.map((name,i)=>btn('<div class="portrait">'+img(['flame4','map9',role(6),'life13'][i])+'</div><div class="cardword"><small>第'+['一','二','三','四'][i]+'站　'+(n[i]?'已点亮':count[i]+' / '+limits[i]+' '+units[i])+'</small><b>'+(i===3?'八神夜茶馆':name)+'</b><p>'+(i===3?'辨八神与取用神':skills[i])+'</p><div class="xp"><i style="width:'+(n[i]?100:100*count[i]/limits[i])+'%"></i></div></div><em>›</em>',i===3?'openAcademy(-2)':cmd[i],'portal '+(i===3?'toTea':'p'+i)+(act===i?' pick':''))).join('');
+ let cards=titles.map((name,i)=>btn('<div class="portrait">'+img(['flame4','map9',role(6),'life13'][i])+'</div><div class="cardword"><small>第'+['一','二','三','四'][i]+'站 · '+(i<2?'初级':'中级')+'　'+(n[i]?'已点亮':count[i]+' / '+limits[i]+' '+units[i])+'</small><b>'+(i===3?'八神夜茶馆':name)+'</b><p>'+(i===3?'辨八神与取用神':skills[i])+'</p><div class="xp"><i style="width:'+(n[i]?100:100*count[i]/limits[i])+'%"></i></div></div><em>›</em>',i===3?'openAcademy(-2)':cmd[i],'portal '+(i===3?'toTea':'p'+i)+(act===i?' pick':''))).join('');
  let notice=reviewCount(),intro=act===0&&!seen.road?'第一次来？点「九宫认路」，和我去送信。':act===-1?'去用神侦探社，自己读一张盘。':act===3?'去八神夜茶馆，看看同一件事换个问法会怎样。':'下一站去'+titles[act]+'。'+goals[act];
- write('scene','<section class="hub"><div class="welcome">'+'<button type="button" aria-label="问问阿离，接下来玩什么" class="mascot" onclick="petAli('+act+')">'+img(store.suit?'role'+store.suit:reduce?'wave00':'welcome')+'</button>'+'<div>'+cap('阿离的灯会手记　·　入门篇')+'<h2>今晚，去灯城走走</h2><p>'+intro+'</p></div></div><div class="portals">'+cards+'</div>'+townExtras(n)+'<div class="foot">'+tiny('新手指南','pocket()')+btn(img('badge')+(notice?'错题回访 · '+notice+' 项':'三题小夜考')+'　›','study()','recallBtn')+tiny('收藏与换装 →','album()')+'</div>'+(saveOK?'':'<p>此浏览器未启用本地保存</p>')+'</section>')
+ write('scene','<section class="hub"><div class="welcome">'+'<button type="button" aria-label="问问阿离，接下来玩什么" class="mascot" onclick="petAli('+act+')">'+img(store.suit?'role'+store.suit:reduce?'wave00':'welcome')+'</button>'+'<div>'+cap('阿离的灯会手记')+'<h2>第一站 · 九宫认路</h2>'+btn(routes?'接着送信　›':'从第一封信开始　›',routes?'first(0)':'replayStart()','homeFirst')+'</div></div><div class="portals">'+cards+'</div>'+townExtras(n)+'<div class="foot">'+tiny('看图认卦','primer()')+btn(img('badge')+(notice?'错题回访 · '+notice+' 项':'三题小夜考')+'　›','study()','recallBtn')+tiny('收藏与换装 →','album()')+'</div>'+(saveOK?'':'<p>此浏览器未启用本地保存</p>')+'</section>')
 }
 function guidebook(){modal('夜巡手册','<p>第一站会记下抢灯、邮路和送信认过的宫位。认遍九宫、完成八趟送信或在抢灯结算时独立连线，都可点亮。第四站每个神有两面，认出两面点一盏灯。学完四站可去侦探社综合读盘，跟着寻物小队练方位，也可以带着自己的问题去研习阁。</p><p>先在固定的九宫中认地标，再认识八门与九星各自的原宫。侦探社里，门和星会换位置。学会区分固定地址和本局落点，就能开始读一张简化盘。</p>'+['九宫认路','八门夜市','九星冒险队','八神夜茶馆','用神侦探社'].map((t,i)=>'<h3>'+t+' · '+(i===3?'辨情形，找用神':skills[i===4?3:i])+'</h3><p>'+(i===3?'看助力与阻力，试着辨别同一件事里不同的线索。':i===4?'十二个生活小案，先找落宫，再比较条件，最后判断什么时候行动。':goals[i])+'</p>').join('')+'<p class="fine">卦象参考《周易·说卦》《乾·象传》，门义参照《奇门遁甲统宗》和本课取象表。采用童坤元阴盘转盘教材的原宫及排盘规则。本课的店铺、角色和案件是记忆故事。所选盘例用东八区时间，判断练习仅供传统文化学习。</p>')}
 function album(){modal('星光行囊',cap('收集星星能解锁阿离的新装扮')+(mode==='home'?btn(img('badge')+'错题回访 · '+reviewCount()+' 项','study()','recallBtn'):'')+'<div class="outfits">'+[0,4,10,12,16].map((n,i)=>{let cost=[0,3,7,12,18][i];return btn(img(n?'role'+n:'face4')+'<b>'+['阿离','画师','飞骑','伶人','调度使'][i]+'</b><small>'+(store.suit===n?'已佩戴':store.marks.length>=cost?'穿上':cost+' 星')+'</small>','wear('+n+')','costume',store.marks.length<cost)}).join('')+'</div>'+teaGallery()+'<p>每次首次完成任务获得星星，可以反复换装。招募星灵后，带他们去侦探社查线索。</p><h3>八门手记　'+store.seen.length+' / 8</h3><div class="shelf">'+ring.map(n=>btn(img('map'+n)+door[n]+'<small>'+(store.seen.includes(n)?homeName[n]:'待逛')+'</small>','readDoor('+n+')','collect')).join('')+'</div><h3>九星同伴　'+store.crew.length+' / 9</h3><div class="shelf">'+ring.concat(5).map(n=>btn(img(role(n))+star[n]+'<small>'+(store.crew.includes(n)?'已入队':'待招募')+'</small>','meet('+n+')','collect'+(store.crew.includes(n)?'':' muted'))).join('')+'</div>')}
@@ -942,12 +1154,12 @@ function freeTown(){townOpen=true;rememberEntry('town');home()}
 function firstLetter(){townOpen=true;rememberEntry('mail');first(0)}
 function completedLetters(){return store.marks.filter(k=>/^route[0-7]$/.test(k)).length}
 function offerArrival(){
- if(townOpen||['#city','#market','#life','#daily','#tea'].includes(location.hash))return false;
+ if(townOpen||['#city','#market','#life','#seek','#daily','#tea'].includes(location.hash))return false;
  if(location.hash!=='#guide'&&(entryChoice()==='town'||completedLetters()||store.crew.length||store.served?.length||store.teaBarCards?.length||Object.keys(store.slicesDone||{}).length))return false;
  const again=entryChoice()==='mail';
- write('scene','<section class="arrive"><div class="arrHero">'+img('welcome')+'</div><div class="arrNote">'+cap('奇门初体验　·　九宫认路')+'<h2>'+(again?'回来啦，接着走吧！':'你好呀，我是阿离！')+'</h2><p>奇门的地图有九格，叫作<b>九宫</b>。<br>陪我送封信，先认认南和北吧。</p>'+
+ write('scene','<section class="arrive"><div class="arrHero">'+img('welcome')+'</div><div class="arrNote">'+cap('第一站　·　九宫认路　/　初级')+'<h2>'+(again?'回来啦，接着走吧！':'你好呀，我是阿离！')+'</h2><p>奇门的地图有九格，叫作<b>九宫</b>。<br>陪我送封信，先认认南和北吧。</p>'+
  primary(again?'接着送信　→':'跟阿离送第一封信　→','firstLetter()')+
- '<div class="arrUnder">'+btn('新手指南','pocket()','arrGuide')+btn('自由逛灯城 ›','freeTown()','arrFree')+'</div></div></section>');
+ '<div class="arrUnder">'+btn('选择难度','guide()','arrLevel')+btn('逛逛灯城 ›','freeTown()','arrFree')+'</div></div></section>');
  if(location.hash==='#guide')pocket();return true
 }
 const pocketPages=[
@@ -971,27 +1183,180 @@ function ticketBack(){
  $('box').scrollTop=$('box').scrollHeight
 }
 function pocket(n=-1){
+ if(!$('box').open&&mode==='first')$('frame')?.contentWindow?.parkForGuide?.();
+
  const map=n<0,joined=n===4,a=pocketPages[n];
  const title=map?'新手指南':joined?'合起来怎么看？':a[0]+' · '+a[1];
  const list=pocketPages.map(([k,t,p],i)=>btn(img(p)+'<span><b>'+k+'</b><small>'+t+'</small></span>›','pocket('+i+')','pgRow')).join('');
- const page=map?'<p>奇门遁甲是一种传统推演方法。按时间排出九宫图，再对照你想问的事找线索。</p><p>朋友送了你一张露天电影票。<b>凭票就能进去吗？</b></p><div class="pgIndex">'+list+'</div>'+btn('把四条线索放在一起　›','pocket(4)','pgTogether'):
+ const door=map&&['home','guide','first'].includes(mode)&&!document.querySelector('#frame[name]')?btn(img('nmpost')+'<span><b>第一站 · 送第一封信</b><small>认南北，保留已有进度</small></span>›','replayStart()','pgStart'):'';
+ const page=map?door+'<p>奇门遁甲是一种传统推演方法。按时间排出九宫图，再对照你想问的事找线索。</p>'+btn('看图认卦　·　分清雷、风、火　›','primer()','pgPrimer')+(store.primer?.learned?.length?btn('我的图鉴　'+store.primer.learned.length+' / 6 组　›', "primer('book')",'pgPrimer'):'')+'<p>朋友送你一张露天电影票。<b>凭票就能进场吗？</b></p><div class="pgIndex">'+list+'</div>'+btn('把四条线索放在一起　›','pocket(4)','pgTogether'):
  joined?'<div class="pgCase"><small>例盘 · 2026 年 9 月 5 日 17 时 · 东八区</small><h3>免票，直接走进去就行吗？</h3><p>问入场，先找<b>开门</b>。试着在图上点它。</p><div class="pgNine">'+cinema.map((x,i)=>i===4?'<span>中五</span>':btn('<small>'+x[0]+'</small><b>'+x[1]+'</b>','findGate('+i+')','pgTile')).join('')+'</div><div id="pgReply" role="status">上南下北，左东右西。</div></div>':
  '<div class="pgLesson">'+img(a[2])+'<p>'+a[3]+'</p></div><p class="pgExample">'+a[5]+'</p><details><summary>展开看看'+a[0]+'的名字和用法</summary><p>'+a[4]+'</p></details>';
- const foot=map?(mode==='home'&&document.querySelector('.arrive')?primary('跟阿离送第一封信　→','closeBox();firstLetter()'):primary('明白了，接着玩','closeBox()')):row(tiny('回目录','pocket()'),n<4?primary(n===3?'合起来看 ›':'下一页 ›','pocket('+(n+1)+')'):primary('回到游戏','closeBox()'));
+ const foot=map?(primary('回到游戏','closeBox()')):row(tiny('回目录','pocket()'),n<4?primary(n===3?'合起来看 ›':'下一页 ›','pocket('+(n+1)+')'):primary('回到游戏','closeBox()'));
  if(!$('box').open)modal(title,'');
  write('box','<div class="bar"><h2>'+title+'</h2>'+'<button aria-label="关闭新手指南" class="close" onclick="closeBox()">×</button>'+'</div><div class="pgBook">'+page+foot+(map?btn('玩法与出处','guidebook()','pgSource'):'')+'</div>');$('box').scrollTop=0
 }
+// Shared by the map and the pocket guide. The only public API is primer().
+const primer=(()=>{
+ const facts=[null,
+  ['kǎn','水','险','水从高处落进深潭。看不清深浅，过河就要当心。'],
+  ['kūn','地','顺','大地托着稻田。农人顺着四季，春种秋收。'],
+  ['zhèn','雷','动','咚！树下的大鼓模仿雷声。雷一响，鸟儿惊得飞了起来。'],
+  ['xùn','风','入','风吹动叶片，还能从关紧的窗缝里钻进来。'],
+  ['zhōng','居中','','灯台在正中，往哪儿走都方便。八卦在外围，中宫不另配卦。'],
+  ['qián','天','健','看云门上的天空。日月天天运行，「健」就是有力量，能坚持。'],
+  ['duì','泽','悦','钟下有一方池塘，古人把这样的水面叫作泽。想想池边的欢声笑语。'],
+  ['gèn','山','止','前面是座大山，路到这里断了，脚步也停了。'],
+  ['lí','火','丽','「丽」在这里指依附。灯火依附灯芯，点亮整个戏台。']
+ ];
+ // The paired illustrations stay in place during each lesson. The last recall uses names only.
+ const pairs=[
+  ['都属木，怎么分？',[3,4],'树能帮你记住木。要分这两宫，再听听是雷声还是风声。',
+   [4,'“窗都关紧了，桌上的纸角还在动。什么从窗缝里钻进来了？”','风能钻进细缝。巽为风，记住这个「入」字。'],
+   [3,'“轰隆！刚才还挤在枝头打盹的麻雀，一下子全飞了。”','雷一响，鸟就动了。震为雷，属木。']],
+  ['雨夜里，听见和看见',[3,9],'《说卦》把雷和电分开讲。听到雷声想震，看到闪电的亮光想离。',
+   [9,'“屋里没点灯，窗外一闪，墙上竟然有了我的影子！”','让影子现出来的是闪电的光。《说卦》里，离也取象为电。'],
+   [3,'“我把眼睛闭上，还是听得见天边那一声轰隆！”','这回听到的是雷声。震为雷，离取闪电的光。']],
+  ['都属金，看天还是看水？',[6,7],'金门框和铜钟帮你记五行。看卦象时，再看看门上的天、钟下的泽。',
+   [7,'“我们约在水边赏荷。你一来，池边就多了一阵笑声。”','荷池是泽，笑声让人想到悦。兑为泽，五行属金。'],
+   [6,'“爷爷从春天到冬天，每天都去晨练，连下雨天也不例外。”','日复一日，坚持不懈。借这件小事记住乾的「健」。']],
+  ['都画了水，谁属水？',[1,7],'泽是兑的卦象，兑宫属金。坎的卦象和五行才都是水。',
+   [1,'“石头底下黑漆漆的。先拿竹竿探一探，看这儿到底有多深。”','水深难测，有陷进去的危险。想想坎一的深潭。'],
+   [7,'“我的小纸船就停在荷花旁边。那座岛明明有水，怎么还属金呢？”','荷池让你想起兑为泽，铜钟提醒你兑七属金。']],
+  ['都属土，顺着走还是停？',[2,8],'一个是托住万物的大地，一个是拦住去路的山。',
+   [8,'“翻过这块石头，前面就没路啦。今天的登山队只能原地歇脚。”','山挡在前面，得停下来。艮为山，记住「止」。'],
+   [2,'“今年回暖得晚。外婆看了看地里的霜，决定过几天再播种。”','等土地暖了再播种，这是顺应时节。坤为地，记住「顺」。']],
+  ['还有一格也属土',[5,2],'坤二、艮八和中五都属土。八个卦围成一圈，数到中央，刚好九宫。',
+   [5,'“我站在这里，四周刚好有八座岛。你来找我吧！”','被八宫围住的只有中五。这里属土，不另配一个卦。'],
+   [2,'“我在西南边等你，稻穗都快扫到我的尾巴了。”','图上南在上、西在右，西南就在右上角。那里是坤二。']]
+ ];
+ const nudges=[
+  ['只有一道细缝，什么能钻进来？','哪种声音来得很突然，能把一树的鸟都惊起来？'],
+  ['想想哪一卦和发光有关。','闭着眼睛，能听见的是雷声还是亮光？'],
+  ['留意两件事，池塘和笑声。','想想「健」的意思。哪一卦代表坚持不懈？'],
+  ['这回要找的是深水里的危险。','注意钟下的荷塘。哪一卦的象是泽？'],
+  ['路断了，想想「止」字。','外婆按天气选日子，想想「顺」字。'],
+  ['哪座岛四面八方都有邻居？','上面是南，右边是西。西南就在右上角。']
+ ];
+ let state;
+ const pos=n=>homeName[n]+' · '+dir[n]+' · '+ele[n];
+ function slot(n,phase){
+  const [py,image,verb,text]=facts[n],teaching=phase==='teach',plain=state.index===pairs.length&&phase!=='won';
+  const title='<b>'+homeName[n]+'</b><small>'+py+'</small>';
+  const pic=plain?'':'<div class="pmArt">'+img('q'+n)+'</div>';
+  const desc=teaching||phase==='won'?'<span class="pmMeta">'+dir[n]+' · 属'+ele[n]+'</span>':'';
+  const body=pic+'<div class="pmName">'+title+'</div>'+desc+
+   (teaching?'<span class="pmWord">'+image+(verb?' · '+verb:'')+'</span><p>'+text+'</p>':'');
+  const sel=phase==='won'&&state.answer[0]===n?' pmRight':phase==='wrong'&&state.bad===n?' pmMiss':'';
+  if(teaching||phase==='won')return '<section class="pmSpot'+sel+'">'+(sel?'<span class="pmSeal">选对了</span>':'')+body+'</section>';
+  return '<button type="button" class="pmSpot pmTap'+sel+'" onclick="primer(\'pick\','+n+')">'+body+'</button>'
+ }
+ function panel(title,body,tag){
+  if(!$('box').open)modal('看图辨卦','');
+  write('box','<section id="pmBoard"><div class="bar"><span>看图辨卦　·　'+tag+'</span><button type="button" class="close" aria-label="关闭练习" onclick="closeBox()">×</button></div>'+
+   '<h2 tabindex="-1">'+title+'</h2>'+body+'</section>');
+  $('box').scrollTop=0;
+  $('pmBoard').querySelector('h2').focus({preventScroll:true})
+ }
+ function next(){
+  const s=state,final=s.index===pairs.length;
+  s.pair=final?(s.missed[0]??s.round%pairs.length):s.order[s.index];
+  const group=pairs[s.pair];
+  s.options=group[1].slice();
+  if(Math.random()>.5)s.options.reverse();
+  s.variant=(s.round+Number(final))%2;
+  s.answer=group[3+s.variant];
+  s.phase=final?'ask':'teach';
+  s.bad=0;
+  render()
+ }
+ function render(){
+  const s=state,[n,question,why]=s.answer,[heading,,tip]=pairs[s.pair];
+  const teach=s.phase==='teach',won=s.phase==='won',wrong=s.phase==='wrong',final=s.index===pairs.length;
+  const tag=final?'收起图片':'第 '+(s.index+1)+' / '+pairs.length+' 组';
+  const title=teach?heading:won?pos(n):final?'只看名字，你还记得吗？':'阿离说的是哪一宫？';
+  const pair='<div class="pmPair">'+s.options.map(k=>slot(k,s.phase)).join('')+'</div>';
+  const note='<div class="pmNote">'+img(won?'face3':'face1')+'<p>'+(teach?tip:won?why:question)+'</p></div>';
+  let action=teach?primary('藏起解释，我来猜','primer(\'ask\')'):won?primary(final?'看看我记住了多少':s.index===pairs.length-1?'不看图，再试一次':'下一组　›','primer(\'next\')'):'';
+  if(wrong)action='<p role="status" class="pmHint">'+homeName[s.bad]+(s.bad===5?'在正中。':'的象是'+facts[s.bad][1]+'。')+nudges[s.pair][s.variant]+' 再点一次试试。</p>';
+  if(!teach&&!won&&!final)action+=btn('再看一眼图解','primer(\'help\')','pmHelp');
+  panel(title,(teach||won?pair+note:note+pair)+action,tag)
+ }
+ function finish(){
+  const s=state,miss=s.missed.length;
+  const revisit=[...new Set([...(s.finalMiss?[s.pair]:[]),...s.missed])];
+  store.primer={...store.primer,rounds:s.round+1,review:revisit};
+  save();
+  panel('六组都找齐了！','<div class="pmEnd">'+img('face3')+
+    '<p>六组里，你有 <b>'+(pairs.length-miss)+'</b> 组一次就认了出来。</p></div>'+
+    '<p class="pmHint">'+(revisit.length?'下次先练'+pairs[revisit[0]][1].map(k=>homeName[k]).join('和')+'。再想一想，这两宫到底哪里不一样？':'下次遇到一棵树，想一想，还需要什么线索才能分清震和巽？')+'</p>'+
+    primary('回到游戏','closeBox()')+btn('翻翻我的图鉴',"primer('book')",'pmHelp')+btn('换一批口信','primer()','pmHelp'),'完成')
+ }
+ function collect(id,miss=false){
+  const saved=store.primer||{},field=miss?'review':'learned';
+  const ids=Array.isArray(saved[field])?saved[field]:[];
+  if(ids.includes(id))return;
+  store.primer={...saved,[field]:[...ids,id]};save()
+ }
+ function book(){
+  const rec=store.primer||{},seen=rec.learned||[],review=rec.review||[];
+  const list=pairs.map(([title,ns,tip],i)=>seen.includes(i)?
+   '<details class="pmLeaf"><summary>'+title+(review.includes(i)?'<small>再认一次</small>':'')+'</summary>'+
+   '<p>'+tip+'</p>'+ns.map(n=>'<div>'+img('q'+n)+'<p><b>'+pos(n)+'</b><br>'+facts[n][3]+'</p></div>').join('')+'</details>':'').join('');
+  panel('我的九宫图鉴',list+'<p class="pmHint">答对一组就收进图鉴。'+(review.length?'下一轮先练容易混淆的几组。':'点开标题，随时都能再看。')+'</p>'+primary('再练一轮','primer()')+btn('回新手指南','pocket()','pmHelp'),seen.length+' / 6 组')
+ }
+ return function(action,n){
+  if(action==='book'){book();return}
+  if(!action){
+   const rec=store.primer||{};
+   const order=pairs.map((_,i)=>i);
+   if(Array.isArray(rec.review))order.sort((a,b)=>+rec.review.includes(b)-Number(rec.review.includes(a)));
+   state={round:Number(rec.rounds)||0,index:0,order,missed:[]};next();return
+  }
+  const s=state;
+  if(!s||!$('pmBoard'))return;
+  if(action==='next'&&s.phase==='won'){
+   if(s.index===pairs.length){finish();state=null;return}
+   s.index++;next();return
+  }
+  if(action==='ask'&&s.phase==='teach')s.phase='ask';
+  if((action==='pick'||action==='help')&&['ask','wrong'].includes(s.phase)){
+   if(action==='pick'&&n===s.answer[0]){
+    s.phase='won';collect(s.pair);chime(n,s.index===pairs.length)
+   }else{
+    collect(s.pair,true);
+    if(s.index===pairs.length)s.finalMiss=true;
+    if(s.index<pairs.length&&!s.missed.includes(s.pair))s.missed.push(s.pair);
+    s.bad=n;s.phase=action==='help'?'teach':'wrong';
+    if(action==='pick')chime(-1)
+   }
+  }
+  render()
+ }
+})();
+
+function replayStart(){
+ if($('box').open)closeBox();
+ townOpen=true;first(3)
+}
 function guide(){
  start('guide',titles[0]);
- const again=completedLetters()||entryChoice()==='mail';
- const extras=[['五行点灯','找五行相同的岛','first(2)'],['限时快递','45 秒送信','first(1)'],['九宫抢灯','三盏连成一线','lanterns()'],['限时抢灯','45 秒练反应','lanterns(true)'],['摘星邮路','帮阿离抄近路','trail()'],['断桥绕行','换条路送信','detour()']];
- layout(board(room,'bridges'),'<div class="postLead">'+cap('第一站　·　认方向')+btn('九宫是什么？','pocket(0)','arrGuide')+'</div><h2>阿离的九宫岛</h2><p>一格就是一宫。先跟我走一趟，记住上南下北。</p>'+
- btn(img('nmpost')+'<div><b>'+(again?'接着送信学九宫':'送信学九宫')+'</b><small>'+(completedLetters()?('已走完 '+completedLetters()+' / 8 趟'):'第一趟 · 只认南北，不计时')+'</small></div>›','first(0)','option postFirst')+
- '<details class="challengeShelf"><summary>更多玩法　·　抢灯、限时快递等</summary><div class="postGames">'+extras.map(([a,b,f])=>btn('<b>'+a+'</b><small>'+b+'</small>',f,'option')).join('')+'</div></details>'+
- (completedLetters()>=2?tiny('下一站 · 八门夜市 →','market()'):'<small class="pgAside">想认识其他岛？点地图上的小岛就能看。</small>'))
+ const done=completedLetters(),medal=store.marks.includes('spring'),high=store.marks.includes('rush');
+ const levels=[
+ ['初级','送信认方向','nmpost',done?'已走 '+done+' / 8 趟':'跟阿离走，先认南北','first(0)'],
+ ['中级','树下的约定','q3',medal?'已破案 · 换条线索':'听雷辨风，找到阿离','first(1)'],
+ ['高级','灯会快递','flame4',high?'再试一次 · 45 秒':'45 秒内按顺序送信','first(4)']
+ ];
+ const best=done<2?0:!medal?1:done<4?0:2;
+ const routes=levels.map(([lev,title,image,line,fn],i)=>btn(img(image)+'<span><b>'+title+'</b><small>'+line+'</small></span><em>'+lev+'</em><i aria-hidden="true">›</i>',fn,'routeChoice'+(i===best?' nextRoute':''))).join('');
+ const extras=[['五行点灯','找出同一五行','first(2)'],['九宫抢灯','把三盏灯连起来','lanterns()'],['摘星邮路','试试最短路线','trail()']];
+ layout(board(room,'bridges'),'<div class="postLead">'+cap('第一站　·　九宫认路')+btn('看图认卦','primer()','arrGuide')+'</div>'+
+ '<div class="routeLevels">'+routes+'</div>'+
+ '<details class="challengeShelf"><summary>自由练习</summary><div class="postGames">'+extras.map(([a,b,f])=>btn('<b>'+a+'</b><small>'+b+'</small>',f,'option')).join('')+'</div></details>'+
+ '<div class="routeFoot">'+tiny('从第一封信重走','replayStart()')+(done>=2?tiny('去八门夜市 →','market()'):'')+'</div>')
 }
 
-function first(i){start('first',titles[0]);music?.pause();write('fr','<div id="exit">'+btn(house+' 九宫岛','guide()','glass')+btn('新手指南','pocket()','glass')+'</div><iframe title="九宫灯会" id="frame"></iframe>');let f=$('frame');f.onload=()=>{if(!f.contentWindow||!f.contentWindow.startRush)return;f.contentWindow.syncAudio(store.sound);if(i===1)f.contentWindow.rushMenu();if(i===2)f.contentWindow.lampMenu()};lanternRoom(f,'media/85581fe7357892ed5394.json')}
+function first(i){start('first',titles[0]);music?.pause();write('fr','<div id="exit">'+btn(house+' 九宫岛','guide()','glass')+btn('新手指南','pocket()','glass')+'</div><iframe title="九宫灯会" id="frame"></iframe>');let f=$('frame');f.onload=()=>{if(!f.contentWindow||!f.contentWindow.startRush)return;f.contentWindow.syncAudio(store.sound);if(i===3)f.contentWindow.replayMail();if(i===4)f.contentWindow.startRush('all');if(i===1)f.contentWindow.rushMenu();if(i===2)f.contentWindow.lampMenu()};lanternRoom(f,'media/af381e98175ff719a041.json')}
 window.addEventListener('message',e=>{if(e.source!==$('frame')?.contentWindow)return;if(e.data?.nightBadge)badge(e.data.nightBadge);if(e.data?.weakPalace)missed('p',+e.data.weakPalace);if(e.data?.fairNext)market();if(e.data?.voice!==undefined){store.sound=e.data.voice;save()}})
 const distance=(n,m)=>{let [x,y]=xy(n),[a,b]=xy(m);return (Math.abs(x-a)+Math.abs(y-b))/100}
 
@@ -1385,12 +1750,12 @@ const cases=[
 window.friendOfTea=i=>!!store.teaFriends?.bonds?.[i];
 function expandPage(s){return s.replace(/@@ASSET_(\w+)@@/g,(_,key)=>art[key])}
 function openAcademy(topic,symbol){
- const tea=topic===-2,daily=topic===-3,life=topic===-1||tea||daily;
- start('first',tea?'八神夜茶馆':life?'生活十二案':'奇门研习阁');if(life)audioStart();else music?.pause();
- write('fr','<div id="exit">'+btn('‹ 灯城','home()','glass')+btn('新手指南','pocket()','glass')+'<span style="font-size:14px;color:#ffedbc">'+(life?'灯城　·　生活练习':'研习阁　·　个人练盘')+'</span></div><iframe name="'+(tea?'lifeTea':daily?'lifeDaily':life?'life12':'academy')+'" title="'+(tea?'八神夜茶馆':life?'生活十二案':'奇门研习阁')+'" id="frame" ></iframe>');
+ const tea=topic===-2,daily=topic===-3,seek=topic===-4,life=topic===-1||tea||daily||seek;
+ start('first',tea?'八神夜茶馆':seek?'寻物小队':life?'生活十二案':'奇门研习阁');if(life)audioStart();else music?.pause();
+ write('fr','<div id="exit">'+btn('‹ 灯城','home()','glass')+btn('新手指南','pocket()','glass topGuide')+'<span style="font-size:14px;color:#ffedbc">'+(life?'灯城　·　生活练习':'研习阁　·　个人练盘')+'</span></div><iframe name="'+(tea?'lifeTea':daily?'lifeDaily':seek?'lifeSeek':life?'life12':'academy')+'" title="'+(tea?'八神夜茶馆':seek?'寻物小队':life?'生活十二案':'奇门研习阁')+'" id="frame" ></iframe>');
  const frame=$('frame');
  if(!life&&Number.isInteger(topic))frame.onload=()=>{if(!frame.contentWindow?.launchTopic)return;frame.onload=null;frame.contentWindow.launchTopic(topic,symbol)};
- lanternRoom(frame,'media/379586a42260026008e1.json');
+ lanternRoom(frame,'media/3a32c79e83ff9ae6122d.json');
 }
 function casesHome(){openAcademy(-1)}
 function journal(){let rows=Object.entries(store.cases);modal('验应手记',rows.length?rows.map(([i,r])=>'<h3>'+cases[i].name+'</h3><p>查证前 · '+(r.guess||'未记录')+'</p><p>首次判断 · '+cases[i].answers[r.choice]+'</p><p>'+escapeText(r.memo)+'</p><p>回信 · '+cases[i].result+'</p><p class="fine">'+(r.choice?'与结果不符':'与结果一致')+'　'+r.when+'</p>'+readingSlip(+i,store.initialReads?.[i],true)+(store.proofs?.[i]?summarySlip(+i,store.proofs[i]):'')).join(''):'<p>拆开第一份回信后，首次判断会留在这里。</p>')}
@@ -2271,7 +2636,7 @@ function townExtras(lit){
  }});
  const seen=archiveEdition?townMilestones(0,Object.keys(store.cases).length):{};
  const legacy=!archiveEdition?'':(seen.pastry===3||seen.moon===8||Object.keys(store.cases).length>=4)?'已亮 · '+seen.files+'案':seen.files+' / 15 案';
- return '<div class="nightPath">'+btn(img('life01')+'<span><b>用神侦探社</b><small>生活十二案　'+Object.keys(store.slicesDone||{}).length+' / 12</small></span><em>›</em>','openAcademy(-1)','toLife')+(archiveEdition?btn(img('glass')+'<span><b>故事旧案</b><small>'+legacy+'</small></span><em>›</em>','casesHome()','p3 toCases'):btn(img('glass')+'<span><b>用神速查</b><small>20 类日常问题</small></span><em>›</em>','whoGuide()','toGuide'))+btn(img('book')+'<span><b>奇门研习阁</b><small>排盘 · 逐步读盘 · 复盘</small></span><em>›</em>','openAcademy()','nightAcademy')+'</div>'
+ return '<div class="nightPath">'+btn(img('life01')+'<span><b>用神侦探社</b><small>高级 · 十二案　'+Object.keys(store.slicesDone||{}).length+' / 12</small></span><em>›</em>','openAcademy(-1)','toLife')+(archiveEdition?btn(img('glass')+'<span><b>故事旧案</b><small>'+legacy+'</small></span><em>›</em>','casesHome()','p3 toCases'):btn(img('glass')+'<span><b>用神速查</b><small>20 类日常问题</small></span><em>›</em>','whoGuide()','toGuide'))+btn(img('book')+'<span><b>奇门研习阁</b><small>排盘 · 逐步读盘 · 复盘</small></span><em>›</em>','openAcademy()','nightAcademy')+'</div>'
 }
 function actThree(a,k,t){
  return '<div class="bar">'+cap('第三幕 · '+t)+'<span class="sceneCount">查证 '+(k+1)+' / '+(a.i?6:11)+'</span></div>'+progress(k,a.i?6:11)
@@ -2578,5 +2943,5 @@ const Night=(()=>{function sfx(k){
  }
 }
 return {sfx}})();
-if(location.hash==='#daily')openAcademy(-3);else if(location.hash==='#tea')openAcademy(-2);else if(location.hash==='#life')openAcademy(-1);else if(location.hash==='#tuanzi')openAcademy(-1);else if(location.hash==='#market')market();else home()
+if(location.hash==='#primer'){guide();primer()}else if(location.hash==='#first')replayStart();else if(location.hash==='#islands')guide();else if(location.hash==='#express')first(1);else if(location.hash==='#rush')first(4);else if(location.hash==='#seek')openAcademy(-4);else if(location.hash==='#daily')openAcademy(-3);else if(location.hash==='#tea')openAcademy(-2);else if(location.hash==='#life')openAcademy(-1);else if(location.hash==='#tuanzi')openAcademy(-1);else if(location.hash==='#market')market();else home()
 </script></body></html>
