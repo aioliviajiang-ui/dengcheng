@@ -766,6 +766,14 @@ body[data-mode=home]:has(.arrive) .shore:after{background:linear-gradient(#00193
  [data-mode=guide] .panel h2{font-size:25px}.postFirst small{font-size:14px}
 }
 @media(max-height:670px) and (max-width:780px){.arrHero img{height:30svh}.arrNote{padding:16px 16px 9px;gap:7px}.arrNote p{font-size:15px}.arrive{margin-bottom:1svh}}
+.arrNote b{white-space:nowrap}.pgNine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.pgNine>span,.pgTile{display:grid;place-content:center;text-align:center;border-radius:13px;color:#1c584d;padding:7px;gap:2px;background:#e4f1e7}
+.pgTile{background:#ffefcc;box-shadow:0 2px #c38e49;border:1px solid #ebc07a}.pgTile small{font-size:13px;color:#755027}
+.pgTile.pgChosen{background:#156858;color:white}.pgChosen small{color:#ffffcf}
+#pgReply{display:grid;gap:12px;line-height:1.6}.pgTicket{border:2px dashed #b45c28;border-radius:12px;padding:15px;background:#ffebc8;box-shadow:inset 0 0 0 4px #fff6db;text-align:center}
+.pgTicket h3{margin:4px 0;color:#803815}.pgTicket span{font-size:14px}
+@media(prefers-reduced-motion:no-preference){.pgTicket{animation:flipStub .32s ease-out both}@keyframes flipStub{from{transform:rotateX(78deg);opacity:.3}}}
+@media(max-width:420px){.pgBook{gap:11px}.pgBook p{font-size:15px}.pgRow{padding:4px 7px}.pgRow img{width:48px}}
 #lanternShare{padding:0;display:grid;place-items:center;width:46px;min-height:44px}
 #lanternShare svg{width:21px;height:21px}
 .invitation{display:grid;gap:12px;place-items:center;text-align:center;padding:0 min(3vw,18px) 5px;min-width:0}
@@ -937,27 +945,41 @@ function offerArrival(){
  if(townOpen||['#city','#market','#life','#daily','#tea'].includes(location.hash))return false;
  if(location.hash!=='#guide'&&(entryChoice()==='town'||completedLetters()||store.crew.length||store.served?.length||store.teaBarCards?.length||Object.keys(store.slicesDone||{}).length))return false;
  const again=entryChoice()==='mail';
- write('scene','<section class="arrive"><div class="arrHero">'+img('welcome')+'</div><div class="arrNote">'+cap('奇门初体验　·　九宫认路')+'<h2>'+(again?'回来啦，接着走吧！':'你好呀，我是阿离！')+'</h2><p>奇门里有一张分成九格的地图，叫作<b>九宫</b>。陪我送封信，先认认南和北吧。</p>'+
+ write('scene','<section class="arrive"><div class="arrHero">'+img('welcome')+'</div><div class="arrNote">'+cap('奇门初体验　·　九宫认路')+'<h2>'+(again?'回来啦，接着走吧！':'你好呀，我是阿离！')+'</h2><p>奇门的地图有九格，叫作<b>九宫</b>。<br>陪我送封信，先认认南和北吧。</p>'+
  primary(again?'接着送信　→':'跟阿离送第一封信　→','firstLetter()')+
  '<div class="arrUnder">'+btn('新手指南','pocket()','arrGuide')+btn('自由逛灯城 ›','freeTown()','arrFree')+'</div></div></section>');
  if(location.hash==='#guide')pocket();return true
 }
 const pocketPages=[
- ['九宫','位置','q9','整张盘分成九格，每格叫一宫。九宫是固定的地址，门、星和神会随盘换位置。','先把地图摆对。奇门图上南下北、左东右西。上面正中叫离九，属火，下面正中叫坎一，属水。','假设露天电影的入场口用「开门」来找。它落在离九，你就先看上面正中这格。'],
- ['八门','事情怎么进行','map9','把八门想成办事时遇到的八种情形。关心能不能进场，先找开门。关心海报写了什么，可以看景门。','休、 生、 伤、 杜、 景、 死、 惊、 开。门名各有侧重，名字听着吓人，也得看看问的是什么。','开门在离九，就读离九里的开门。海报上写着「免票」，先别急着出发，还得看看入场要不要预约。'],
- ['九星','特点与本领','role6','九星用来观察天时、事物的特点，问到人时也能借它理解做事风格。游戏里组队帮助记忆，实际读盘不能手动换星。','天蓬、天任、天冲、天辅、天英、天芮、天柱、天心、天禽。比如天英常让人想到光亮、展示和引人注目的事。','假设同宫还有天英。想想银幕和灯光，哪件事最值得确认？露天放映，天黑前后画面会很不一样。'],
- ['八神','还有哪些内情','life13','八神为同一件事补充线索，也能直接用来找重点。比如想看两个人能否协调，可以先看六合。','值符、螣蛇、太阴、六合、白虎、玄武、九地、九天。玄武常提示信息不全，螣蛇可提示反复，不能据此给人定性。','假设这里又见玄武。票面有一行小字不容易看清，值得问问「除了这张票，还要预约码吗？」']
+ ['九宫','位置','q1','整张盘分成九格，每格叫一宫。九宫是固定的地址，门、星和神会随盘换位置。','先把地图摆对。奇门图上南下北、左东右西。上排巽四、离九、坤二。中排震三、中五、兑七。下排艮八、坎一、乾六。','下面正中间是坎一。待会儿读这张电影票的例盘时，咱们会回到这里。'],
+ ['八门','事情怎么进行','map6','把八门想成办事时遇到的八种情形。关心能不能进场，先找开门。关心海报写了什么，可以看景门。','休、生、伤、杜、景、死、惊、开。门名各有侧重，名字听着吓人，也得看看问的是什么。','这张盘里，开门落在坎一。海报上写着「免票」，先别急着出发，还得看看入场要不要预约。'],
+ ['九星','特点与本领','role6','九星用来观察天时、事物的特点，问到人时也能借它理解做事风格。游戏里组队帮助记忆，实际读盘不能手动换星。','天蓬、天任、天冲、天辅、天英、天芮、天柱、天心、天禽。比如天英常让人想到光亮、展示和引人注目的事。','在坎一，开门旁边有天英。电影靠光影呈现，天英很贴题。不过，再亮眼的海报也没告诉你，进场要带什么。'],
+ ['八神','还有哪些内情','life13','八神为同一件事补充线索，也能直接用来找重点。比如想看两个人能否协调，可以先看六合。','值符、螣蛇、太阴、六合、白虎、玄武、九地、九天。玄武常提示信息不全，螣蛇可提示反复，不能据此给人定性。','同一格还有玄武。把票翻过来看看吧。值得问一句「除了这张票，还要预约码吗？」']
 ];
+// The nine cells of the 2026-09-05 17:00 example. Verified against the academy engine.
+const cinema=[['巽四','伤门'],['离九','杜门'],['坤二','景门'],['震三','生门'],[],['兑七','死门'],['艮八','休门'],['坎一','开门'],['乾六','惊门']];
+function findGate(i){
+ const e=$('pgReply');
+ if(i!==7){e.textContent=cinema[i][0]+'是'+cinema[i][1]+'。找找最下一排正中间，哪一扇门有开放、通行的意思？';return}
+ const tile=q('.pgTile[onclick="findGate(7)"]');tile.classList.add('pgChosen');
+ e.innerHTML='<p><b>找到了！开门在坎一。</b> 再看看同一格里的星和神。</p><div class="pgSquare"><b>坎一 · 北 · 水</b><span>玄武</span><strong>天英　开门</strong></div><p><b>天英</b>让人联想到银幕和光影。<b>开门</b>让我们先想到有机会进去。可同宫又有<b>玄武</b>，有没有哪条入场要求没看见？</p>'+btn('把电影票翻过来','ticketBack()','pgTogether');
+ e.scrollIntoView({block:'nearest'})
+}
+function ticketBack(){
+ const e=$('pgReply');
+ e.innerHTML='<div class="pgTicket"><small>湖畔露天电影　·　票背</small><h3>免费入场，请先预约</h3><span>入场时请出示预约码</span></div><p>差点白跑一趟！刚才看到玄武，你想到要检查小字。真正让你知道还差一步的，是票背这句话。</p><p>现在就可以去预约了。等拿到预约码，再约朋友在门口见。</p><small>这是虚构故事配合实排例盘。刚才只读了一宫，完整判断还要看人、事和其他条件。</small>';
+ $('box').scrollTop=$('box').scrollHeight
+}
 function pocket(n=-1){
  const map=n<0,joined=n===4,a=pocketPages[n];
  const title=map?'新手指南':joined?'合起来怎么看？':a[0]+' · '+a[1];
  const list=pocketPages.map(([k,t,p],i)=>btn(img(p)+'<span><b>'+k+'</b><small>'+t+'</small></span>›','pocket('+i+')','pgRow')).join('');
- const page=map?'<p>朋友约你去看露天电影。拿到票以后，你最想弄清什么？</p><div class="pgIndex">'+list+'</div>'+btn('把四条线索放在一起　›','pocket(4)','pgTogether'):
- joined?'<div class="pgCase"><small>取象示意　·　只练怎么串联线索</small><h3>有票就能进场吗？</h3><div class="pgSquare"><b>离九 · 南 · 火</b><span>玄武</span><strong>天英　开门</strong></div><p>问入场，先找<b>开门</b>。它在<b>离九</b>，就留在这一格往下看。<b>天英</b>让你注意放映条件。<b>玄武</b>提醒你，票面可能还有没读完的小字。</p><p>我会先保留这张票，查清进场条件。你翻到背面，果然写着「免票，需预约」。有票是好开头，还差一次预约。</p><small>这是拆开讲意思的假设例子。真盘还要看人和事的关系、限制条件，再向现实求证。</small></div>':
+ const page=map?'<p>奇门遁甲是一种传统推演方法。按时间排出九宫图，再对照你想问的事找线索。</p><p>朋友送了你一张露天电影票。<b>凭票就能进去吗？</b></p><div class="pgIndex">'+list+'</div>'+btn('把四条线索放在一起　›','pocket(4)','pgTogether'):
+ joined?'<div class="pgCase"><small>例盘 · 2026 年 9 月 5 日 17 时 · 东八区</small><h3>免票，直接走进去就行吗？</h3><p>问入场，先找<b>开门</b>。试着在图上点它。</p><div class="pgNine">'+cinema.map((x,i)=>i===4?'<span>中五</span>':btn('<small>'+x[0]+'</small><b>'+x[1]+'</b>','findGate('+i+')','pgTile')).join('')+'</div><div id="pgReply" role="status">上南下北，左东右西。</div></div>':
  '<div class="pgLesson">'+img(a[2])+'<p>'+a[3]+'</p></div><p class="pgExample">'+a[5]+'</p><details><summary>展开看看'+a[0]+'的名字和用法</summary><p>'+a[4]+'</p></details>';
  const foot=map?(mode==='home'&&document.querySelector('.arrive')?primary('跟阿离送第一封信　→','closeBox();firstLetter()'):primary('明白了，接着玩','closeBox()')):row(tiny('回目录','pocket()'),n<4?primary(n===3?'合起来看 ›':'下一页 ›','pocket('+(n+1)+')'):primary('回到游戏','closeBox()'));
  if(!$('box').open)modal(title,'');
- write('box','<div class="bar"><h2>'+title+'</h2>'+btn('×','closeBox()','close')+'</div><div class="pgBook">'+page+foot+(map?btn('玩法与出处','guidebook()','pgSource'):'')+'</div>');$('box').scrollTop=0
+ write('box','<div class="bar"><h2>'+title+'</h2>'+'<button aria-label="关闭新手指南" class="close" onclick="closeBox()">×</button>'+'</div><div class="pgBook">'+page+foot+(map?btn('玩法与出处','guidebook()','pgSource'):'')+'</div>');$('box').scrollTop=0
 }
 function guide(){
  start('guide',titles[0]);
